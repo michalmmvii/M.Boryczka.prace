@@ -1,0 +1,15 @@
+1. String.
+2. Number.
+3. Wiersz 2.
+4. świecie.
+5. Witaj, świecie!.
+6. Wartość wpisana przez użytkownika.
+7. 71.
+8. 4.
+9. 16 i 536.
+10.
+true
+false
+true
+true
+false
