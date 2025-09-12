@@ -1,0 +1,13 @@
+1. jeden.
+2. to jest jeden.
+3. zaloguj.
+4. Witaj, jesteś użytkownikiem systemu: Janek.
+5. Pobudka, już rano.
+6. Wynik:
+ true,
+ false,
+ true,
+ true.
+7. Wynik:
+Liczba 100 jest MNIEJSZA lub równa 100.
+Liczba 100 jest parzysta.

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let age = prompt("Ile masz lat?");
+age = Number(age);
+let message;
+if(age >= 21){
+message = "Możesz wejść do lokalu i spożywać alkohol.";
+}else if(age >= 19){
+message = "Możesz wejść do lokalu, ale nie wolno Ci spożywać alkoholu.";
+}else{
+message = "Nie możesz wejść do lokalu!";
+}
+console.log(message);
+    </script>
+</body>
+</html>

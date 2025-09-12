@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const randomNumber = Math.floor(Math.random() * 6);
+let answer = "Coś poszło nie tak";
+let question = prompt("Zapytaj o cokolwiek");
+switch (randomNumber) {
+case 0:
+answer = "Ułoży się";
+break;
+case 1:
+answer = "Może tak, może nie";
+break;
+case 2:
+answer = "Prawdopodobnie nie";
+break;
+case 3:
+answer = "Bardzo prawdopodobne";
+break;
+default:
+answer = "Nic mi o tym nie wiadomo";
+}
+let output = "Zadano mi pytanie: " + question + ". Moja odpowiedź: " + answer;
+console.log(output);
+    </script>
+</body>
+</html>
